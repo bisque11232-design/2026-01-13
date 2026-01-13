@@ -1,1 +1,1 @@
-git_color = "깃컬러a버전입니다"
+git_color = "깃컬러a버전입니다2"
